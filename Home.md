@@ -1,1 +1,1 @@
->  This contains all the stuffs I have learned since the beginning of my career
+>  This contains all the stuffs I have learned since the start of my career. 
